@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-19 00:09:54 UTC",
-  "report_date": "2026-12-16",
+  "generated_utc": "2026-12-26 00:58:19 UTC",
+  "report_date": "2026-12-21",
   "note": "COT reflects each Tuesday's positioning, released Fri ~3pm CT. Weekly, lagged bias tool \u2014 not an intraday signal.",
   "errors": [
     "NQ"
@@ -11,20 +11,36 @@
       "code": "SP",
       "legacy": [
         {
-          "date": "2026-12-16",
-          "oi": 3825777,
-          "noncomm_long": 337867,
-          "noncomm_short": 365355,
-          "noncomm_spread": 960895,
-          "comm_long": 2196875,
-          "comm_short": 2309169,
-          "nonrept_long": 330140,
-          "nonrept_short": 190358,
-          "traders_total": 484,
-          "traders_noncomm_long": 98,
-          "traders_noncomm_short": 66,
-          "traders_comm_long": 284,
-          "traders_comm_short": 209
+          "date": "2026-12-21",
+          "oi": 146105,
+          "noncomm_long": 42154,
+          "noncomm_short": 16923,
+          "noncomm_spread": 5035,
+          "comm_long": 24960,
+          "comm_short": 34410,
+          "nonrept_long": 73955,
+          "nonrept_short": 89737,
+          "traders_total": 28,
+          "traders_noncomm_long": 8,
+          "traders_noncomm_short": 6,
+          "traders_comm_long": 12,
+          "traders_comm_short": 7
+        },
+        {
+          "date": "2026-12-21",
+          "oi": 2757257,
+          "noncomm_long": 246998,
+          "noncomm_short": 360506,
+          "noncomm_spread": 633794,
+          "comm_long": 1605342,
+          "comm_short": 1595726,
+          "nonrept_long": 271124,
+          "nonrept_short": 167231,
+          "traders_total": 465,
+          "traders_noncomm_long": 96,
+          "traders_noncomm_short": 59,
+          "traders_comm_long": 259,
+          "traders_comm_short": 196
         },
         {
           "date": "2026-12-16",
@@ -41,6 +57,22 @@
           "traders_noncomm_short": 5,
           "traders_comm_long": 20,
           "traders_comm_short": 12
+        },
+        {
+          "date": "2026-12-16",
+          "oi": 3825777,
+          "noncomm_long": 337867,
+          "noncomm_short": 365355,
+          "noncomm_spread": 960895,
+          "comm_long": 2196875,
+          "comm_short": 2309169,
+          "nonrept_long": 330140,
+          "nonrept_short": 190358,
+          "traders_total": 484,
+          "traders_noncomm_long": 98,
+          "traders_noncomm_short": 66,
+          "traders_comm_long": 284,
+          "traders_comm_short": 209
         },
         {
           "date": "2026-12-14",
@@ -73,38 +105,6 @@
           "traders_noncomm_short": 5,
           "traders_comm_long": 16,
           "traders_comm_short": 11
-        },
-        {
-          "date": "2026-12-08",
-          "oi": 3197993,
-          "noncomm_long": 304758,
-          "noncomm_short": 352109,
-          "noncomm_spread": 756700,
-          "comm_long": 1824442,
-          "comm_short": 1911865,
-          "nonrept_long": 312093,
-          "nonrept_short": 177319,
-          "traders_total": 463,
-          "traders_noncomm_long": 93,
-          "traders_noncomm_short": 60,
-          "traders_comm_long": 263,
-          "traders_comm_short": 196
-        },
-        {
-          "date": "2026-12-08",
-          "oi": 399113,
-          "noncomm_long": 259481,
-          "noncomm_short": 66682,
-          "noncomm_spread": 9314,
-          "comm_long": 37676,
-          "comm_short": 88751,
-          "nonrept_long": 92642,
-          "nonrept_short": 234366,
-          "traders_total": 38,
-          "traders_noncomm_long": 13,
-          "traders_noncomm_short": 8,
-          "traders_comm_long": 14,
-          "traders_comm_short": 8
         }
       ]
     },
@@ -113,20 +113,20 @@
       "code": "RTY",
       "legacy": [
         {
-          "date": "2026-12-16",
-          "oi": 46486,
-          "noncomm_long": 12369,
-          "noncomm_short": 20189,
-          "noncomm_spread": 1701,
-          "comm_long": 32305,
-          "comm_short": 24520,
-          "nonrept_long": 111,
-          "nonrept_short": 76,
-          "traders_total": 22,
-          "traders_noncomm_long": 5,
-          "traders_noncomm_short": 3,
-          "traders_comm_long": 8,
-          "traders_comm_short": 9
+          "date": "2026-12-21",
+          "oi": 16065,
+          "noncomm_long": 7674,
+          "noncomm_short": 6670,
+          "noncomm_spread": 272,
+          "comm_long": 1761,
+          "comm_short": 2206,
+          "nonrept_long": 6358,
+          "nonrept_short": 6917,
+          "traders_total": 28,
+          "traders_noncomm_long": 10,
+          "traders_noncomm_short": 9,
+          "traders_comm_long": 6,
+          "traders_comm_short": 3
         },
         {
           "date": "2026-12-16",
@@ -143,6 +143,22 @@
           "traders_noncomm_short": 8,
           "traders_comm_long": 13,
           "traders_comm_short": 6
+        },
+        {
+          "date": "2026-12-16",
+          "oi": 46486,
+          "noncomm_long": 12369,
+          "noncomm_short": 20189,
+          "noncomm_spread": 1701,
+          "comm_long": 32305,
+          "comm_short": 24520,
+          "nonrept_long": 111,
+          "nonrept_short": 76,
+          "traders_total": 22,
+          "traders_noncomm_long": 5,
+          "traders_noncomm_short": 3,
+          "traders_comm_long": 8,
+          "traders_comm_short": 9
         },
         {
           "date": "2026-12-14",
@@ -191,22 +207,6 @@
           "traders_noncomm_short": 11,
           "traders_comm_long": 12,
           "traders_comm_short": 3
-        },
-        {
-          "date": "2026-12-08",
-          "oi": 46609,
-          "noncomm_long": 12729,
-          "noncomm_short": 20594,
-          "noncomm_spread": 1677,
-          "comm_long": 32092,
-          "comm_short": 24337,
-          "nonrept_long": 111,
-          "nonrept_short": 1,
-          "traders_total": 22,
-          "traders_noncomm_long": 5,
-          "traders_noncomm_short": 3,
-          "traders_comm_long": 9,
-          "traders_comm_short": 9
         }
       ]
     },
@@ -214,6 +214,22 @@
       "name": "VIX Futures",
       "code": "VX",
       "legacy": [
+        {
+          "date": "2026-12-21",
+          "oi": 292018,
+          "noncomm_long": 64462,
+          "noncomm_short": 88602,
+          "noncomm_spread": 65669,
+          "comm_long": 144235,
+          "comm_short": 114587,
+          "nonrept_long": 17652,
+          "nonrept_short": 23160,
+          "traders_total": 158,
+          "traders_noncomm_long": 42,
+          "traders_noncomm_short": 59,
+          "traders_comm_long": 45,
+          "traders_comm_short": 41
+        },
         {
           "date": "2026-12-16",
           "oi": 322109,
@@ -293,22 +309,6 @@
           "traders_noncomm_short": 78,
           "traders_comm_long": 43,
           "traders_comm_short": 42
-        },
-        {
-          "date": "2026-11-17",
-          "oi": 397562,
-          "noncomm_long": 93801,
-          "noncomm_short": 136725,
-          "noncomm_spread": 95474,
-          "comm_long": 181813,
-          "comm_short": 138484,
-          "nonrept_long": 26474,
-          "nonrept_short": 26879,
-          "traders_total": 192,
-          "traders_noncomm_long": 58,
-          "traders_noncomm_short": 73,
-          "traders_comm_long": 49,
-          "traders_comm_short": 43
         }
       ]
     }
